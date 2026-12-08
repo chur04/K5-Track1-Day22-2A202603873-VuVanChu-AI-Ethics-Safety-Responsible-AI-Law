@@ -2,7 +2,7 @@
 
 Tổng hợp từ bài của Chu và nội dung Huy đã chia sẻ; phần B là **đề xuất của Chu để hai người rà soát và chốt**, không khẳng định đã được cả bàn thống nhất. Phạm vi hiện biết gồm hai ngành; bổ sung nếu bàn còn thành viên khác.
 
-- Bàn số: 
+- Bàn số: 1
 - Thành viên và ngành: Vũ Văn Chủ — Y tế / health assistant; Đào Quang Huy — Mobility / autonomous driving.
 
 ## A · Tổng hợp theo ngành
